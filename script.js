@@ -66,7 +66,7 @@ const navToggle = document.querySelector(".nav-toggle");
 const revealTargets = document.querySelectorAll(
     ".hero .topbar, .hero .col > *, section:not(.hero) .topbar, section:not(.hero) .title, " +
     "section:not(.hero) .row > .col, .timeline-item, .card-company, .card-projects, " +
-    ".card-tools, .card-lesson, .card-visi-misi"
+    ".card-tools, .card-lesson, .card-visi-misi, .doc-item"
 );
 
 revealTargets.forEach((element) => element.setAttribute("data-reveal", ""));
