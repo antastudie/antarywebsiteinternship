@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav aria-label="Navigasi Utama">
+            <div class="nav-logos">
+                <img src="./images/logo-sekolah.jpeg" alt="Logo Sekolah">
+                <img src="./images/logo-company.jpeg" alt="Logo Company">
+
+            </div>
+            <button class="nav-toggle" aria-label="Buka Menu" aria-expanded="false">
+                <span></span>
+
+            </button>
+            <ul>
+                 <li><a href="#hero"class="active">Home</a></li>
+                 <li><a href="#about-me">About Me</a></li> 
+                 <li><a href="#company">Company</a></li> 
+                 <li><a href="#visi-misi">Visi &amp; Misi</a></li>
+                 <li><a href="#projects">Projects</a></li>  
+                 <li><a href="#journey">Dokumentasi</a></li> 
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ini section hero -->
+        <section class="hero" id="hero">
+            <div class="wrap">
+                <div class="topbar">
+                    <span>01 &ndash; Opening</span>
+                    <span>Presentasi PKL &ndash; [Periode PKL]</span>
+                </div>
+                <!-- END topbar -->
+
+                <div class="row">
+                    <div class="col hero-text">
+                        <div class="hero-logos">
+                            <div class="logo-box">
+                                <img src="./images/logo-sekolah.jpeg" alt="Logo Sekolah">
+                                <span>Logo Sekolah</span>
+                            </div>
+                            <div class="logo-box">
+                                <img src="./images/logo-company.jpeg" alt="Logo Jasa Marketing Pro">
+                                <span>Logo JMP</span>
+                            </div>
+                        </div>
+
+                        <h1 class="title">My Internship <br> <span class="italic">Journey</span></h1>
+                        <h3 class="hero-company">Jasa Marketing Pro</h3>
+                        <p class="hero-desc">Perjalanan belajar saya selama praktik kerja lapangan dari beradaptasi dengan lingkungan kerja, membangun website nyata, hingga memahami dunia digital marketing.</p>
+
+                        <div class="info">
+                            <div class="name student">
+                                <span>Nama</span>
+                                <p>Luh Suci Antary</p>
+                            </div>
+
+                            <div class="school student">
+                                <span>Sekolah</span>
+                                <p>SMK TI Bali Global Denpasar</p>
+                            </div>
+
+                            <div class="major student">
+                                <span>Jurusan</span>
+                                <p>Rekayasa Perangkat Lunak </p>
+                            </div>
+                        </div>
+
+                        <a href="#about-me" class="btn-hero">Mulai Presentasi &rarr;</a>
+                    </div>
+                    <!-- end col -->
+
+                    <div class="col">
+                        <div class="hero-gallery">
+                            <div class="gallery-grid">
+                                <img src="images/grid-hero.jpeg" alt="Foto Dokumentasi PKL" loading="lazy">
+                            </div>
+                            <span class="gallery-caption">Foto Dokumentasi PKL</span>
+                        </div>
+                    </div>
+                    <!-- END col -->
+                </div>
+                <!-- End row -->
+
+                <a href="#about-me" class="scroll-hint"><span></span>Scroll</a>
+            </div>
+        </section>
+
+        <!-- Section about me -->
+        <section class="about-me" id="about-me">
+            <div class="wrap">
+                <div class="row">
+                    <div class="col">
+                        <div class="image-about-me">
+                            <img src="images/Foto Antary .jpeg" alt="about me">
+                        </div>
+                    </div>
+
+                    <!-- End Col -->
+                    <div class="col">
+                        <div class="topbar">
+                            <span>02- About Me</span>
+                        </div>
+                        <!-- End Topbar -->
+
+                        <h1 class="title">The Person Behind The <br> <span class="italic">Projects</span></h1>
+
+                        <p>Halo, saya Antary, siswa Rekayasa Perangkat Lunak di SMK TI Bali Global Denpasar. 
+                             Saya tertarik pada dunia Software Engineering, khususnya Web Development, UI/UX Design, Database Management, dan Problem Solving. 
+                             Melalui PKL di Jasa Marketing Pro, saya berkesempatan mengembangkan keterampilan tersebut
+                             melalui pengalaman dan proyek nyata.</p>
+
+                        <div class="skill">
+                            <span class="badge-skill">Web Development</span>
+                            <span class="badge-skill">UI/UX Design</span>
+                            <span class="badge-skill">Digital Marketing</span>
+                        </div>
+                        <!-- End Skill -->
+
+                        <div class="student-info">
+                            <div class="info-item">
+                                <label>Nama</label><br>
+                                <strong>Luh Suci Antary</strong>
+                            </div>
+
+                            <div class="info-item">
+                                <label>NIS</label><br>
+                                <strong>7437</strong>
+                            </div>
+
+                            <div class="info-item full">
+                                <label>Sekolah</label><br>
+                                <strong>SMK TI Bali Global Denpasar</strong>
+                            </div>
+
+                            <div class="info-item">
+                                <label>Jurusan</label><br>
+                                <strong>Rekayasa Perangkat Lunak</strong>
+                            </div>
+
+                            <div class="info-item">
+                                <label>Kelas</label><br>
+                                <strong>XI RPL 1 </strong>
+                            </div>
+
+                            <div class="info-item">
+                                <label>Tempat PKL</label><br>
+                                <strong>Jasa Marketing Pro</strong>
+                            </div>
+
+                            <div class="info-item">
+                                <label>Periode PKL</label><br>
+                                <strong>2026-2027</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End Row -->
+            </div>
+            <!-- End Wrap -->
+        </section>
+
+      
+<!-- Section Company Profile -->
+<!-- Section Company Profile -->
+        <section class="company-profile" id="company-profile">
+            <div class="wrap">
+                <div class="topbar">
+                    <span>03-Company Profile</span>
+                    <span>Jasa Marketing Pro</span>
+                </div>
+                <!-- END Topbar -->
+
+                <div class="row">
+                    <div class="col">
+                        <span class="subtitlle">TEMPAT SAYA BERTUMBUH</span>
+
+                        <h1 class="title">Getting to Know <br> <span class="italic">Jasa Marketing Pro</span></h1>
+
+                        <p>Jasa Marketing Pro merupakan tempat saya menjalani Praktik Kerja Lapangan untuk memperoleh pengalaman kerja secara langsung. Melalui kegiatan PKL, saya belajar mengenai pengembangan website, desain digital, dan aktivitas pemasaran digital.</p>
+
+                        <div class="row">
+                            <div class="col">
+                                <div class="card-company">
+                                    <svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M4 21V4a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v17M15 9h4a1 1 0 0 1 1 1v11M2 21h20M8 7h1M11 7h1M8 11h1M11 11h1M8 15h1M11 15h1M17 13h1M17 17h1M9 21v-3h3v3" />
+                                    </svg>
+                                    <div class="card-text">
+                                        <label>Nama Perusahaan</label>
+                                        <span>Jasa Marketing Pro</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- End Col -->
+
+                            <div class="col">
+                                <div class="card-company">
+                                    <svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M12 3 2 8l10 5 10-5-10-5ZM2 12.5l10 5 10-5M2 17l10 5 10-5" />
+                                    </svg>
+                                    <div class="card-text">
+                                        <label>Bidang</label>
+                                        <span>Digital Marketing dan Pengembangan Website</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- End Col -->
+
+                            <div class="col">
+                                <div class="card-company">
+                                    <svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M5 6a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v10H5V6ZM2 16h20v1.5A1.5 1.5 0 0 1 20.5 19h-17A1.5 1.5 0 0 1 2 17.5V16Z" />
+                                    </svg>
+                                    <div class="card-text">
+                                        <label>Kegiatan</label>
+                                        <span>Pembelajaran dan pengerjaan project</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- End Col -->
+
+                            <div class="col">
+                                <div class="card-company">
+                                    <svg class="card-icon" viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6ZM4 10h16M8 2v4M16 2v4M8 14h.01M12 14h.01M16 14h.01M8 17.5h.01M12 17.5h.01M16 17.5h.01" />
+                                    </svg>
+                                    <div class="card-text">
+                                        <label>Periode</label>
+                                        <span>2026</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- End Col -->
+
+                            <!-- End Row -->
+                        </div>
+                    </div>
+                    <!-- End Col -->
+
+                    <div class="col">
+                        <div class="carousel" aria-roledescription="carousel" aria-label="Foto Jasa Marketing Pro">
+                            <button class="carousel-btn prev" type="button" aria-label="Slide sebelumnya">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+                            </button>
+
+                            <div class="carousel-viewport">
+                                <div class="carousel-track">
+                                    <!-- Ganti src dengan foto kamu -->
+                                    <figure class="carousel-slide">
+                                        <img src="images/Foto Tim Jmp.jpeg" alt="Foto bersama tim Jasa Marketing Pro" onerror="this.remove()">
+                                    </figure>
+                                    <figure class="carousel-slide">
+                                        <img src="images/Foto Website Jmp.jpeg" alt="Website Jasa Marketing Pro" onerror="this.remove()">
+                                    </figure>
+                                    <figure class="carousel-slide">
+                                        <img src="./images/company-3.jpg" alt="Kegiatan PKL di Jasa Marketing Pro" onerror="this.remove()">
+                                    </figure>
+                                </div>
+                            </div>
+
+                            <button class="carousel-btn next" type="button" aria-label="Slide berikutnya">
+                                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+                            </button>
+
+                            <div class="carousel-dots" role="tablist"></div>
+                        </div>
+                    </div>
+                    <!-- End Col -->
+                </div>
+                <!-- END row -->
+            </div>
+            <!-- END Wrap -->
+        </section>
+</section>
+
+        <section class="visi-misi" id="visi-misi">
+            <div class="wrap">
+                <div class="topbar">
+                    <span>04 Visi Misi</span>
+                    <span>Jasa Marketing Pro</span>
+                </div>
+                <!-- End Topbar -->
+
+                <h1>Visi dan Misi Perusahaan</h1>
+
+                <div class="card-visi-misi">
+                    <span class="subtitlle"></span>
+                    <h3 class="italic">Menjadi mitra strategis digital marketing yang terpercaya
+                         dalam mendorong pertumbuhan bisnis berkelanjutan.</h3>
+                </div>
+                <!-- End Card -->
+
+                <span class="subtitlle">MISI</span>
+
+                <div class="wrap-misi">
+                    <div class="card-visi-misi">
+                        <h3>01</h3>
+                        <h1>Strategi Digital yang Efektif</h1>
+                        <p>Menghadirkan strategi digital marketing 
+                           yang efektif dan tepat sasaran untuk mendukung kebutuhan bisnis klien.</p>
+                    </div>
+                    <!-- End Card -->
+
+                    <div class="card-visi-misi">
+                        <h3>02</h3>
+                        <h1>Inovasi dan <br> Adaptasi</h1>
+                        <p>Mengembangkan pendekatan pemasaran digital yang adaptif dan inovatif
+                             berdasarkan insight serta perkembangan teknologi.</p>
+                    </div>
+                    <!-- End Card -->
+
+                    <div class="card-visi-misi">
+                        <h3>03</h3>
+                        <h1>Pertumbuhan Bisnis Berkelanjutan</h1>
+                        <p>Membantu bisnis klien berkembang secara terarah dan berkelanjutan 
+                            melalui strategi digital marketing yang berdampak.</p>
+                    </div>
+                    <!-- End Card -->
+                </div>
+            </div>
+        </section>
+        <section class="journey" id="journey">
+            <div class="wrap">
+                <div class="topbar">
+                    <span>05 - Perjalanan</span><span>Internship Journey</span>
+                </div>
+                <!-- END Topbar -->
+                <h1 class="title">A Journey of <span class="italic">Learning &amp; Growth</span></h1>
+                <ol class="timeline">
+                    <li class="timeline-item">
+                        <span class="timeline-marker" aria-hidden="true"></span>
+                        <span class="timeline-number">01</span>
+                        <h3>Adapt &amp; Explore</h3>
+                        <p>Mengenal dunia kerja dan standar perusahaan.</p>
+                    </li>
+                    <li class="timeline-item">
+                        <span class="timeline-marker" aria-hidden="true"></span>
+                        <span class="timeline-number">02</span>
+                        <h3>Learn the Tools</h3>
+                        <p>Mempelajari tools dan teknologi yang digunakan di industri.</p>
+                    </li>
+                    <li class="timeline-item">
+                        <span class="timeline-marker" aria-hidden="true"></span>
+                        <span class="timeline-number">03</span>
+                        <h3>Work on Projects</h3>
+                        <p>Mengerjakan project nyata yang sesuai dengan kebutuhan perusahaan.</p>
+                    </li>
+                    <li class="timeline-item">
+                        <span class="timeline-marker" aria-hidden="true"></span>
+                        <span class="timeline-number">04</span>
+                        <h3>Improve Digital Skills</h3>
+                        <p>Mengasah kemampuan di bidang web development dan digital marketing.</p>
+                    </li>
+                    <li class="timeline-item">
+                        <span class="timeline-marker" aria-hidden="true"></span>
+                        <span class="timeline-number">05</span>
+                        <h3>Reflect &amp; Prepare</h3>
+                        <p>Meninjau kembali pengalaman dan mempersiapkan diri untuk langkah selanjutnya.</p>
+                    </li>
+                </ol>
+                <!-- END Timeline -->
+                <div class="wrap-experience">
+                    <div class="row-experience">
+                        <div class="col-title">
+                            <h1 class="title">What is Experience <br> <span class="italic">Taught Me</span></h1>       
+                        </div>
+                        <!-- End COL Title -->
+                         <div class="card-lesson">
+                                <span class="subtitle">01</span>
+                                <h3>Technical Skills</h3>
+                                <p>Praktik langsung membangun dan merapikan website</p>
+                            </div>
+                            <div class="card-lesson">
+                                <span class="subtitle">02</span>
+                                <h3>Digital Markerting</h3>
+                                <p>Memahami strategi pemasaran digital seperti SEO, konten marketing </p>
+                            </div>
+                            <div class="card-lesson">
+                                <span class="subtitle">03</span>
+                                <h3>Technical Skills</h3>
+                                <p>Praktik langsung membangun dan merapikan website</p>
+                            </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+            <section class="projects" id="projects">
+                <div class="wrap">
+                    <div class="topbar">
+                        <span>06-Projects</span><span>Selected Work</span>
+                    </div>
+                    <!-- End Topbar -->
+
+                     <h1 class="title">Projects I’ve<span class="italic"> Worked On</span></h1>
+                     <p>Berikut beberapa project yang saya kerjakan selama PKL di Jasa Marketing Pro.</p>
+
+                     <div class="row">
+                            <div class="col">
+                                <article class="card-projects">
+                                    <div class="project-thumb">
+                                        <img src="images/projects/antary-portfolio.png" alt="Tampilan halaman Antary Portfolio" loading="lazy">
+                                    </div>
+                                    <div class="topbar-project">
+                                        <span>01</span><span>Personal Portfolio</span>
+                                    </div>
+                                    <h3>Antary Portfolio</h3>
+                                    <p>Website portfolio pribadi untuk memperkenalkan diri, project, skill, dan pencapaian saya.</p>
+                                    <button type="button" class="btn-view-project" data-project="antary-portfolio">View Projects</button>
+                                </article>
+                            </div>
+                            <!-- End Col -->
+
+                            <div class="col">
+                                <article class="card-projects">
+                                    <div class="project-thumb">
+                                        <img src="images/projects/google-business-profile.png" alt="Tampilan landing page Google Business Profile" loading="lazy">
+                                    </div>
+                                    <div class="topbar-project">
+                                        <span>02</span><span>Landing Page</span>
+                                    </div>
+                                    <h3>Google Business Profile</h3>
+                                    <p>Landing page jasa optimasi Google Business Profile agar bisnis lebih mudah ditemukan di Google Maps.</p>
+                                    <button type="button" class="btn-view-project" data-project="google-business-profile">View Projects</button>
+                                </article>
+                            </div>
+                            <!-- End Col -->
+                              <div class="col">
+                                <article class="card-projects">
+                                    <div class="project-thumb">
+                                        <img src="images/projects/google-business-profile.png" alt="Tampilan landing page Google Business Profile" loading="lazy">
+                                    </div>
+                                    <div class="topbar-project">
+                                        <span>03</span><span>Landing Page</span>
+                                    </div>
+                                    <h3>Google Business Profile</h3>
+                                    <p>Landing page jasa optimasi Google Business Profile agar bisnis lebih mudah ditemukan di Google Maps.</p>
+                                    <button type="button" class="btn-view-project" data-project="project-">View Projects</button>
+                                </article>
+                            </div>
+                            <!-- End Col -->
+                     </div>
+                     <!-- End Row -->
+                            
+                </div>
+                    
+            </section>
+            <!-- TOOLS -->
+             <section class="tools" id="tools">
+                <div class="wrap">
+                    <div class="topbar">
+                        <span>07- Tools & pengalaman</span><span>Digital Experince </span>
+                    </div>
+                    <!-- END TOPBAR -->
+
+                     <h1 class="title">Beyond<span class="italic">Website Development</span></h1>
+                     <div class="wrap-tools">
+                        <div class="card-tools">
+                            <img src="images/logo wordpress.jpeg" alt="tools-1">
+                            <h5>WordPress & Elementor</h5>
+                            <p>Membangun halaman website secara visual.</p>
+                            <span>Peran</span>
+                        </div>
+                        <!-- End Card Tools -->
+
+                        <div class="card-tools">
+                            <img src="" alt="tools-1">
+                            <h5>WordPress & Elementor</h5>
+                            <p>Membangun halaman website secara visual.</p>
+                            <span>Peran</span>
+                        </div>
+                        <!-- End Card Tools -->
+                        
+                     </div>
+                </div>
+
+             </section>
+             <!-- Section Lesson-->
+        <section class="lesson" id="lesson">
+            <div class="wrap">
+                <div class="topbar">
+                    <span>08 - Pelajaran</span><span>Lessons Learned</span>
+                </div>
+                <!-- END Topbar -->
+                <h1 class="title">What is Experience <span class="italic">Taught Me</span></h1>
+                <div class="row">
+                    <div class="col">
+                        <div class="wrap-lesson">
+                            <div class="card-lesson">
+                                <span class="subtitle">01</span>
+                                <h5>Technical Skills</h5>
+                                <p>Praktik langsung membangun dan merapikan website</p>
+                            </div>
+                            <div class="card-lesson">
+                                <span class="subtitle">02</span>
+                                <h5>Technical Skills</h5>
+                                <p>Praktik langsung membangun dan merapikan website</p>
+                            </div>
+                            <div class="card-lesson">
+                                <span class="subtitle">03</span>
+                                <h5>Technical Skills</h5>
+                                <p>Praktik langsung membangun dan merapikan website</p>
+                            </div>
+                            <div class="card-lesson">
+                                <span class="subtitle">04</span>
+                                <h5>Technical Skills</h5>
+                                <p>Praktik langsung membangun dan merapikan website</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- END COL Left-->
+                    <div class="col">
+                        <div class="wrap-image-lesson">
+                            <img src="" alt="lesson">
+
+                        </div>
+                    </div>
+                    <!-- END COL Right -->
+                </div>
+                <!-- END ROW -->
+            </div>
+        </section>
+        <section class="closing" id="closing"> 
+            <div class="wrap">
+                <div class="topbar">
+                    <span>09-Penutup</span><span>closing</span>
+
+                </div>
+                <!-- End Topbar-->
+                 <div class="wrap-closing">
+                    <h1 class="title">Thank You for Being <span class="italic">Part of My Journey.</span></h1>
+                    <p>Terima kasih kepada Jasa Marketing Pro, guru pembimbing, dan <br> 
+                        semua yang telah mendampingi proses belajar saya selama menjalankan kegiatan 
+                        PKL. </p>
+
+                        <div class="wrap-logo-closing">
+                            <img src="./images/logo-sekolah.jpeg" alt="Logo Sekolah">
+                            <img src="./images/logo-company.jpeg" alt="Logo Perusahaan">
+                        </div>
+                         
+                        <div class="img-closing">
+                            <img src="" alt="closing">
+                        </div>
+                        <span>[Nama Siswa]</span>
+                        <span>XI RPL 1</span>
+                        <span>SMK TI BALI GLOBAL DENPASAR</span>
+                 </div>
+            </div>
+            
+        </section>
+    </main>
+
+    <!-- Modal Detail Project -->
+    <dialog class="project-modal" id="project-modal" aria-labelledby="project-modal-title">
+        <div class="project-modal-inner">
+            <button type="button" class="project-modal-close" aria-label="Tutup detail project">&times;</button>
+
+            <div class="project-modal-thumb">
+                <img src="" alt="" id="project-modal-img">
+            </div>
+
+            <div class="project-modal-body">
+                <div class="topbar-project">
+                    <span id="project-modal-number"></span><span id="project-modal-category"></span>
+                </div>
+                <h2 id="project-modal-title"></h2>
+                <p id="project-modal-desc"></p>
+
+                <div class="project-modal-built">
+                    <img src="WordPress.com-Logo.wine.png" alt="">
+                    <div>
+                        <span>Dibuat menggunakan</span>
+                        <strong>WordPress</strong>
+                    </div>
+                </div>
+
+                <h4>Detail Project</h4>
+                <dl class="project-modal-meta" id="project-modal-meta"></dl>
+
+                <h4>Isi Halaman</h4>
+                <ul class="project-modal-list" id="project-modal-sections"></ul>
+            </div>
+        </div>
+    </dialog>
+
+        <script src="script.js"></script>
+</body>
+
+</html>
