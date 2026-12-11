@@ -1,13 +1,64 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap');
+/* GOOGLE FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&display=swap');
+
+
+/* FONT VARIABLES */
+:root {
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'DM Sans', sans-serif;
+  --font-label: 'Oswald', sans-serif;
+  --font-accent: 'Cormorant Garamond', serif;
+}
+
+
+/* BODY */
+body {
+  font-family: var(--font-body);
+}
+
+
+/* MAIN HEADING */
+h1, h2, h3 {
+  font-family: var(--font-heading);
+  font-weight: 500;
+}
+
+
+/* ITALIC HEADING */
+.italic,
+.heading-italic {
+  font-family: var(--font-accent);
+  font-style: italic;
+}
+
+
+/* SECTION LABEL */
+.section-label,
+.section-number,
+.topbar,
+.eyebrow {
+  font-family: var(--font-label);
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+
+/* PARAGRAPH */
+p {
+  font-family: var(--font-body);
+  font-weight: 400;
+  line-height: 1.8;
+}
 
 html, body {
-    font-family: 'DM Sans', sans-serif;
     margin: 0;
     padding: 0;
     background-color: #641E3C;
     width: 100%;
     overflow-x: clip;
 }
+
 section{
     padding:80px 0;
 }
