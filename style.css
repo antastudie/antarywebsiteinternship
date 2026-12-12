@@ -208,7 +208,9 @@ section{
 .hero-gallery {
     border: 1px solid rgba(255,255,255,.6);
     border-radius: 6px;
-    padding: 14px 14px 18px;
+    padding: 14px 0;
+    text-align: center;
+    margin: 10px 30px;
 }
 .gallery-grid {
     position: relative;
@@ -365,7 +367,7 @@ section{
 }
 
 /* Section Company Profile */
-/* Section Company Profile */
+
 .company-profile {
     color: #ffffff;
     padding: 40px 0;

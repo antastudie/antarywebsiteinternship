@@ -239,7 +239,7 @@ function openProjectModal(id) {
     const img = document.getElementById("project-modal-img");
     img.src = data.image;
     img.alt = "Tampilan " + data.title;
-    document.getElementById("project-modal-number").textContent = data.number;
+    document.getElementById("project-modal-number").textContent = data.number ;
     document.getElementById("project-modal-category").textContent = data.category;
     document.getElementById("project-modal-title").textContent = data.title;
     document.getElementById("project-modal-desc").textContent = data.description;
