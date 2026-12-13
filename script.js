@@ -181,9 +181,7 @@ const projectData = {
         title: "Antary Portfolio",
         image: "images/projects/antary-portfolio.png",
         description:
-            "Website portfolio pribadi yang memperkenalkan saya sebagai siswa Software Engineering. " +
-            "Website ini menampilkan profil, project yang pernah dibuat, skill, pengalaman, serta kontak " +
-            "dengan nuansa warna maroon dan pink yang lembut.",
+            "Website portfolio pribadi yang dibuat untuk memperkenalkan profil saya sebagai siswa Rekayasa Perangkat Lunak. Website ini berisi informasi tentang diri saya, keterampilan yang sedang dikembangkan, pengalaman, serta beberapa project yang pernah dikerjakan.",
         meta: {
             "Platform": "WordPress",
             "Jenis": "Website Portfolio",
