@@ -121,7 +121,7 @@ section{
     flex-wrap: nowrap;
 }
 .hero .hero-text { width: 56%; }
-.hero .col:last-child { width: 40%; }
+.hero .col:last-child { width: 35%; }
 
 /* Logo boxes */
 .hero-logos {
@@ -209,6 +209,7 @@ section{
     border: 1px solid rgba(255,255,255,.6);
     border-radius: 6px;
     padding: 14px 14px 18px;
+    text-align: center;
 }
 .gallery-grid {
     position: relative;
