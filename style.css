@@ -1323,20 +1323,87 @@ body.modal-open{ overflow: hidden; }
 
 .row-experience{
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: minmax(0, 1.4fr) repeat(3, minmax(0, 1fr));
+    align-items: start;
+    gap: 20px 32px;
+}
+
+.row-experience .col-title{
+    align-self: stretch;
+    display: flex;
     align-items: center;
-    gap: 20px;
+}
+
+.row-experience .card-lesson{
+    display: flex;
+    flex-direction: column;
+    padding: 20px 0;
+}
+
+.row-experience .card-lesson .subtitle{
+    display: block;
+    margin: 0 0 6px;
+    line-height: 1;
+}
+
+.row-experience .card-lesson h3{
+    margin: 0 0 12px;
+    line-height: 1.25;
 }
 
 .col-title{
-    width: 400px;
+    padding-right: 20px;
     border-right: 1px solid white;
 }
 
 .col-title .title{
-    font-size: 36px;
+    font-size: clamp(26px, 3vw, 36px);
+    margin: 0;
+}
+.card-lesson p{
+    margin: 0;
+    line-height: 1.7;
+}
+/* Tablet: judul satu baris penuh, kartu 3 kolom di bawahnya */
+@media (max-width: 900px){
+    .row-experience{
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        align-items: start;
+    }
+
+    .col-title{
+        grid-column: 1 / -1;
+        padding: 0 0 20px;
+        border-right: 0;
+        border-bottom: 1px solid white;
+    }
 }
 
+/* Mobile: semua menumpuk satu kolom */
+@media (max-width: 600px){
+    .row-experience{
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0;
+    }
+
+    .col-title{
+        padding-bottom: 16px;
+    }
+
+    .row-experience .card-lesson{
+        padding: 16px 0;
+        border-bottom: 1px solid rgba(255,255,255,.25);
+    }
+
+    .row-experience .card-lesson:last-child{
+        border-bottom: 0;
+    }
+
+    .row-experience .card-lesson h3{
+        font-size: 20px;
+        margin-bottom: 8px;
+    }
+}
 /* =================================
    ABOUT ME - PHOTO FRAME
 ================================= */
@@ -1402,67 +1469,4 @@ body.modal-open{ overflow: hidden; }
 /* Geser frame foto sedikit ke kiri */
 .about-me .image-about-me {
     transform: translateX(-20px);
-}
-.wrap-experience{
-    border-top: 1px solid white;
-    margin-top: 20px;
-    padding: 20px 0; 
-}
-
-.row-experience{
-    display: grid;
-    grid-template-columns: minmax(0, 1.4fr) repeat(3, minmax(0, 1fr));
-    align-items: center;
-    gap: 20px;
-}
-
-.col-title{
-    padding-right: 20px;
-    border-right: 1px solid white;
-}
-
-.col-title .title{
-    font-size: clamp(26px, 3vw, 36px);
-    margin: 0;
-}
-
-/* Tablet: judul satu baris penuh, kartu 3 kolom di bawahnya */
-@media (max-width: 900px){
-    .row-experience{
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        align-items: start;
-    }
-
-    .col-title{
-        grid-column: 1 / -1;
-        padding: 0 0 20px;
-        border-right: 0;
-        border-bottom: 1px solid white;
-    }
-}
-
-/* Mobile: semua menumpuk satu kolom */
-@media (max-width: 600px){
-    .row-experience{
-        grid-template-columns: minmax(0, 1fr);
-        gap: 0;
-    }
-
-    .col-title{
-        padding-bottom: 16px;
-    }
-
-    .row-experience .card-lesson{
-        padding: 16px 0;
-        border-bottom: 1px solid rgba(255,255,255,.25);
-    }
-
-    .row-experience .card-lesson:last-child{
-        border-bottom: 0;
-    }
-
-    .row-experience .card-lesson h3{
-        font-size: 20px;
-        margin-bottom: 8px;
-    }
 }
