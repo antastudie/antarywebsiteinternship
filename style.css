@@ -52,13 +52,13 @@ p {
 }
 
 html, body {
+    /* font-family:"lora",sans-serif; */
     margin: 0;
     padding: 0;
     background-color: #641E3C;
     width: 100%;
     overflow-x: clip;
 }
-
 section{
     padding:80px 0;
 }
@@ -208,9 +208,7 @@ section{
 .hero-gallery {
     border: 1px solid rgba(255,255,255,.6);
     border-radius: 6px;
-    padding: 14px 0;
-    text-align: center;
-    margin: 10px 30px;
+    padding: 14px 14px 18px;
 }
 .gallery-grid {
     position: relative;
@@ -367,7 +365,6 @@ section{
 }
 
 /* Section Company Profile */
-
 .company-profile {
     color: #ffffff;
     padding: 40px 0;
@@ -555,7 +552,6 @@ section{
 .wrap-misi .card-visi-misi p{
     margin: 0;
 }
-
 
 /* ===== Navbar ===== */
 header{
@@ -748,12 +744,13 @@ nav a.active::after{content:"";position:absolute;left:0;bottom:0;width:20px;heig
 .tools{
     color: #ffffff;
     padding: 40px 0 ;
-    min-height: 75vh;
+    min-height: 100vh;
 }
 
 .wrap-tools{
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
+    margin: 0 15%;
     gap: 20px;  
 }
 
@@ -765,16 +762,16 @@ nav a.active::after{content:"";position:absolute;left:0;bottom:0;width:20px;heig
 }
 
 .card-tools img{
-    width: 75px;
-    height: 80px;
+    width: 60px;
+    height: 60px;
     
 }
 
-.card-tools h3 {
+.card-tools h5{
     color: #641E32;
 }
 
-.card-tools p {
+.card-tools p{
     color: #641E32;
 }
 
@@ -794,7 +791,6 @@ nav a.active::after{content:"";position:absolute;left:0;bottom:0;width:20px;heig
 
 .card-lesson{
     padding: 20px 10px;
-
 }
 
 .card-lesson h3{
@@ -802,7 +798,6 @@ nav a.active::after{content:"";position:absolute;left:0;bottom:0;width:20px;heig
     font-weight: 500;
     margin: 0 0 16px;
 }
-
 /* Galeri dokumentasi */
 .lesson .title{ margin-bottom: 12px; }
 
@@ -850,15 +845,6 @@ nav a.active::after{content:"";position:absolute;left:0;bottom:0;width:20px;heig
     font-size: 12px;
     letter-spacing: .08em;
     text-transform: uppercase;
-}
-
-
-.wrap-image-lesson{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 20px;
-   margin-left: 30px;
 }
 
 /* section closing */
@@ -1005,7 +991,7 @@ nav{ color: #641E32; }
         padding: 8px 12px 8px 20px;
         border-radius: 28px;
     }
-    .nav-logos img{ width: 72px; }
+    .nav-logos img{ width: 40px; height: 40px; flex-shrink: 0; }
     .nav-toggle{ display: block; }
 
     /* Animasi ikon hamburger jadi X */
@@ -1045,11 +1031,16 @@ nav{ color: #641E32; }
 
     /* Card company tetap 2 kolom di tablet */
     .company-profile .row .row .col{ width: 50%; }
+    .company-profile > .wrap > .row{ flex-wrap: wrap; gap: 32px; }
 
     .wrap-misi{ grid-template-columns: 1fr; }
     .wrap-tools{ grid-template-columns: repeat(2, 1fr); }
 
     .projects .row{ gap: 32px; align-items: stretch; }
+
+    .doc-grid{ grid-template-columns: repeat(2, 1fr); }
+    .doc-item, .doc-item.doc-wide{ grid-column: span 1; }
+    .doc-item:last-child{ grid-column: span 2; }
     .card-project{ margin-left: 0; }
 }
 
@@ -1075,6 +1066,8 @@ nav{ color: #641E32; }
 
     .wrap-tools{ grid-template-columns: 1fr; }
     .wrap-lesson{ grid-template-columns: 1fr; }
+    .doc-grid{ grid-template-columns: 1fr; }
+    .doc-item:last-child{ grid-column: span 1; }
 }
 
 /* ===== Motion: reveal on scroll and subtle card interaction ===== */
@@ -1124,7 +1117,10 @@ nav{ color: #641E32; }
 /* =========================================================
    PROJECT CARDS + MODAL
    ========================================================= */
-.projects .row{ align-items: stretch; }
+.projects .row{ 
+    align-items: center;
+    justify-content:center;
+}
 
 .card-projects{
     display: flex;
@@ -1319,37 +1315,26 @@ body.modal-open{ overflow: hidden; }
     .project-thumb img{ transition: none; }
 }
 
-/* ABOUT ME - PHOTO FRAME */
-.about-me .image-about-me {
-    position: relative;
-    display: flex;
-    justify-content: center;
+.wrap-experience{
+    border-top: 1px solid white;
+    margin-top: 20px;
+    padding: 20px 0; 
+}
+
+.row-experience{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
     align-items: center;
-    perspective: 1000px;
-    transform: translateX(-35px);
+    gap: 20px;
 }
 
-/* Outline luar */
-.about-me .image-about-me::before {
-    content: "";
-    position: absolute;
-    inset: 12px;
-    border: 2px solid #FFFFFF;
-    border-radius: 18px;
-    pointer-events: none;
-    z-index: 2;
-    transition: all .5s ease;
+.col-title{
+    width: 400px;
+    border-right: 1px solid white;
 }
 
-/* Outline kedua */
-.about-me .image-about-me::after {
-    content: "";
-    position: absolute;
-    inset: 5px;
-    border: 1px solid #8C3B50;
-    border-radius: 22px;
-    pointer-events: none;
-    transition: all .5s ease;
+.col-title .title{
+    font-size: 36px;
 }
 
 /* =================================
@@ -1414,24 +1399,70 @@ body.modal-open{ overflow: hidden; }
     transform: rotate(2deg);
 }
 
+/* Geser frame foto sedikit ke kiri */
+.about-me .image-about-me {
+    transform: translateX(-20px);
+}
 .wrap-experience{
-    border-top: 1px solid #ffffff;
+    border-top: 1px solid white;
     margin-top: 20px;
-    padding: 20px 0;
+    padding: 20px 0; 
 }
 
 .row-experience{
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: minmax(0, 1.4fr) repeat(3, minmax(0, 1fr));
     align-items: center;
     gap: 20px;
 }
 
 .col-title{
-    width: 400px;
-    border-right: 1px solid #ffffff;
+    padding-right: 20px;
+    border-right: 1px solid white;
 }
 
 .col-title .title{
-    font-size: 36px;
+    font-size: clamp(26px, 3vw, 36px);
+    margin: 0;
+}
+
+/* Tablet: judul satu baris penuh, kartu 3 kolom di bawahnya */
+@media (max-width: 900px){
+    .row-experience{
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        align-items: start;
+    }
+
+    .col-title{
+        grid-column: 1 / -1;
+        padding: 0 0 20px;
+        border-right: 0;
+        border-bottom: 1px solid white;
+    }
+}
+
+/* Mobile: semua menumpuk satu kolom */
+@media (max-width: 600px){
+    .row-experience{
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0;
+    }
+
+    .col-title{
+        padding-bottom: 16px;
+    }
+
+    .row-experience .card-lesson{
+        padding: 16px 0;
+        border-bottom: 1px solid rgba(255,255,255,.25);
+    }
+
+    .row-experience .card-lesson:last-child{
+        border-bottom: 0;
+    }
+
+    .row-experience .card-lesson h3{
+        font-size: 20px;
+        margin-bottom: 8px;
+    }
 }
